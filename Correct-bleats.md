@@ -1,4 +1,4 @@
-# Correct bleats
+
 Here are lists of allowed bleats in every version of the game.
 
 ## 1.3
