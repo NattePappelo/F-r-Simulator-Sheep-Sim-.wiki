@@ -2,7 +2,7 @@
 ## Linux:
 I assume you're using a beginner friendly distro with python 3 built in. If not: HELP YOURSELF!
 
-1. download this repository
+1. download this repository as .zip
 2. extract the .zip
 3. open the "1.3" folder
 4. open the terminal in this folder by right clicking
@@ -20,4 +20,4 @@ There is the normal python version of the game that i recomend and "Emerick edit
 5. dubble click on main.py
 
 ### Emerick edition:
-1. [link](https://github.com/NattePappelo/F-r-Simulator-Sheep-Sim-/raw/refs/heads/main/1.3/EmerickEdition/FS1.3EmerickEdition.zip)
+[Download](https://github.com/NattePappelo/F-r-Simulator-Sheep-Sim-/raw/refs/heads/main/1.3/EmerickEdition/FS1.3EmerickEdition.zip)
