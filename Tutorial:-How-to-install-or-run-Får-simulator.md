@@ -4,6 +4,7 @@ I assume you're using a beginner friendly distro with python 3 built in. If not:
 
 1. download this repository as .zip
 2. extract the .zip
+![image](https://github.com/NattePappelo/NattePappelo.github.io/blob/main/pictures/downloadZipFromGithub.png?raw=true)
 3. open the "1.3" folder
 4. open the terminal in this folder by right clicking
 5. run this command `python3 main.py`
