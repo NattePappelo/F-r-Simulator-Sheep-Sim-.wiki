@@ -53,6 +53,19 @@ Here are lists of allowed bleats in every version of the game.
 * mää!
 * MÄÄ!
 * MÄ!
+### German
+* Bää
+* Bä
+* bä
+* bää
+* BÄÄ
+* BÄ
+* Bää!
+* Bä!
+* bä!
+* bää!
+* BÄÄ!
+* BÄ!
 ### Pirate speak
 * Arr
 * ARR
